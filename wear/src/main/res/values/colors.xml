@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="background">#000000</color>
+    <color name="surface">#121212</color>
+    <color name="primary">#BB86FC</color>
+    <color name="primary_variant">#7F39FB</color>
+    <color name="primary_transparent">#33BB86FC</color>
+    <color name="secondary">#9D4EDD</color>
+    <color name="accent">#E040FB</color>
+    <color name="text_dim">#9E9E9E</color>
+
+    <!-- Status Colors -->
+    <color name="status_online">#00E676</color>
+    <color name="status_offline">#FF5252</color>
+    <color name="status_warning">#FFD600</color>
+</resources>

@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Mi Aplicación</string>
+    <string name="action_settings">Ajustes</string>
+    <!-- Strings used for fragments for navigation -->
+    <string name="first_fragment_label">Monitor Principal</string>
+    <string name="second_fragment_label">Detalles de Lecturas</string>
+    <string name="next">Ir a Detalles</string>
+    <string name="previous">Volver</string>
+    <string name="no_readings">Esperando datos del reloj...</string>
+    <string name="sending_test_data">Enviando prueba a MongoDB Atlas...</string>
+    <string name="app_title">Monitor de Sensores (Atlas)</string>
+    <string name="test_atlas">GUARDAR DATOS EN MONGO ATLAS</string>
+    <string name="last_readings">Últimas lecturas recibidas:</string>
+    <string name="lorem_ipsum">Este es el detalle de la aplicación para el monitoreo de sensores.</string>
+    <string name="welcome_back">Bienvenido de nuevo,</string>
+    <string name="health_insight">Estado de Salud</string>
+    <string name="heart_rate">RITMO CARDÍACO</string>
+    <string name="steps">PASOS</string>
+    <string name="sleep">SUEÑO</string>
+    <string name="bpm">BPM</string>
+    <string name="push_to_cloud">SUBIR A LA NUBE</string>
+    <string name="history">Historial</string>
+    <string name="settings">Ajustes</string>
+    <string name="atlas_disconnected">ATLAS DESCONECTADO</string>
+    <string name="atlas_connected">ATLAS CONECTADO</string>
+</resources>
